@@ -1,0 +1,6 @@
+package enums;
+
+public enum SocketType {
+    AM1, AM2, AM3, AM4, AM5 ,FM1, FM2,LGA775 ,LGA1150, LGA1151, LGA1155, LGA1156
+    ,LGA1200, LGA1700 ,LGA1366, LGA2011, LGA2066
+}
